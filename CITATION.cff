@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "H-1B Wage-Level Demotion Index — FY2026 Dataset"
+type: dataset
+authors:
+  - family-names: Talha
+    given-names: Muhammad
+    affiliation: VisaTalentUSA
+version: 1.0.0
+date-released: 2026-12-30
+license: CC-BY-4.0
+url: "https://visatalentusa.com/h1b-wage-level-demotion-index"
+abstract: >-
+  Modeled exposure of FY2026 H-1B Labor Condition Application filings to the
+  February 9, 2027 OEWS wage-level floors (91 FR 82032), derived from the
+  U.S. Department of Labor FY2026 LCA disclosure and worksites files and BLS
+  May 2025 OEWS percentiles. Headline: 79.5% of OEWS-governed filings
+  (406,440 cases; sensitivity range 74.5-83.3%) and 66.9% of all 482,938
+  strict Certified full-time filings (a lower bound) sit below the modeled
+  floor. Floors are modeled, not official; figures refresh to official DOL
+  FLAG tables on February 9, 2027.
+keywords:
+  - H-1B
+  - prevailing wage
+  - OEWS
+  - Labor Condition Application
+  - wage levels
+  - immigration data
+references:
+  - type: report
+    title: "H-1B Wage-Level Demotion Index"
+    authors:
+      - family-names: Talha
+        given-names: Muhammad
+        affiliation: VisaTalentUSA
+    year: 2026
+    url: "https://visatalentusa.com/h1b-wage-level-demotion-index"
